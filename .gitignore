@@ -1,0 +1,16 @@
+bin/
+obj/
+publish/
+.dotnet/
+.nuget/
+.tmp/
+test-assets/
+empty-test/
+screenshots/
+data/
+pic/
+*.user
+*.suo
+.vs/
+DesktopImageDisplay.exe
+*.pdb
